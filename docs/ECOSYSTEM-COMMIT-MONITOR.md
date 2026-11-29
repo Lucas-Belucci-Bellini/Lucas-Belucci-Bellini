@@ -2,7 +2,7 @@
 
 > Snapshot horário do ecossistema público. O perfil acompanha o último commit de cada repositório e agrega mudanças; ele não espelha o histórico inteiro dos projetos.
 
-**Última varredura:** `2026-11-28T10:26:26Z`  
+**Última varredura:** `2026-11-29T00:37:39Z`  
 **Intervalo configurado:** `1 hora`  
 **Repositórios acompanhados:** `71`  
 **Repositórios com mudanças desde a última varredura:** `1`  
@@ -10,16 +10,16 @@
 
 ## Contadores
 
-- **Commits rastreados pelo ecossistema:** `5333`
-- **Commits dos projetos:** `5017`
-- **Commits do próprio monitor:** `316`
+- **Commits rastreados pelo ecossistema:** `5335`
+- **Commits dos projetos:** `5018`
+- **Commits do próprio monitor:** `317`
 - **Commits de projetos detectados nesta hora:** `1`
 
 > O contador acima é uma métrica própria do monitor. Ele não é o mesmo que **GitHub Contributions**. O contador do monitor cresce somente quando há mudança semântica e o snapshot é publicado; varreduras sem mudança são no-op.
 
 ## Mudanças detectadas
 
-- **Projeto-Baluarte** — 1 commit(s) — [6a6c6dc27a10](https://github.com/Lucas-Belucci-Bellini/Projeto-Baluarte/commit/6a6c6dc27a10fa4243fe876440fcdd11dddf8f35) — Atualiza câmbio (dólar, euro, bitcoin) [automático]
+- **Projeto-Baluarte** — 1 commit(s) — [4dfa97e784e9](https://github.com/Lucas-Belucci-Bellini/Projeto-Baluarte/commit/4dfa97e784e9e72b0eabe13d117903c805ba1884) — Atualiza câmbio (dólar, euro, bitcoin) [automático]
 
 ## Erros de consulta
 
