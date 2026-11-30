@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-11-30T00:13:04Z",
+  "scanned_at": "2026-11-30T08:24:06Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -250,10 +250,10 @@
     },
     "Cronicas-da-Baluarte-Onde-os-Deuses-Sangram": {
       "branch": "main",
-      "sha": "3479ad4d74f15cdbee407509c348feaa11cf0166",
-      "date": "2026-10-11T16:29:50Z",
-      "message": "docs: add repository-specific engineering prompt",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/3479ad4d74f15cdbee407509c348feaa11cf0166"
+      "sha": "8c84068d97eceaab81b9ca48492469c42fc72da0",
+      "date": "2026-11-30T06:13:06Z",
+      "message": "Merge pull request #9 from Lucas-Belucci-Bellini/claude/upbeat-ptolemy-k31csp",
+      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/8c84068d97eceaab81b9ca48492469c42fc72da0"
     },
     "Customizable-birthday-invitation": {
       "branch": "main",
@@ -403,13 +403,6 @@
       "message": "docs: add repository-specific engineering prompt",
       "url": "https://github.com/Lucas-Belucci-Bellini/Project-Vanguard/commit/7c5681780be43db0ba926c765839baf8c991b866"
     },
-    "Projeto-Baluarte": {
-      "branch": "main",
-      "sha": "c17dab69c1aa877d761d28bf65630c919d7c02db",
-      "date": "2026-11-29T20:50:58Z",
-      "message": "Atualiza câmbio (dólar, euro, bitcoin) [automático]",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Projeto-Baluarte/commit/c17dab69c1aa877d761d28bf65630c919d7c02db"
-    },
     "Projeto-Baluarte-Social-Media": {
       "branch": "main",
       "error": "HTTP Error 409: Conflict"
@@ -493,14 +486,14 @@
     }
   },
   "metrics": {
-    "tracked_commits": 5339,
-    "project_commits": 5020,
-    "monitor_commits": 319,
-    "detected_project_commits_this_scan": 1,
+    "tracked_commits": 5344,
+    "project_commits": 5024,
+    "monitor_commits": 320,
+    "detected_project_commits_this_scan": 4,
     "monitor_commit_this_scan": 1
   },
   "summary": {
-    "repositories_scanned": 71,
+    "repositories_scanned": 70,
     "repositories_changed": 1,
     "errors": 3
   },

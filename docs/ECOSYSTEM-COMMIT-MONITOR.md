@@ -2,24 +2,24 @@
 
 > Snapshot horário do ecossistema público. O perfil acompanha o último commit de cada repositório e agrega mudanças; ele não espelha o histórico inteiro dos projetos.
 
-**Última varredura:** `2026-11-30T00:13:04Z`  
+**Última varredura:** `2026-11-30T08:24:06Z`  
 **Intervalo configurado:** `1 hora`  
-**Repositórios acompanhados:** `71`  
+**Repositórios acompanhados:** `70`  
 **Repositórios com mudanças desde a última varredura:** `1`  
 **Falhas de consulta:** `3`
 
 ## Contadores
 
-- **Commits rastreados pelo ecossistema:** `5339`
-- **Commits dos projetos:** `5020`
-- **Commits do próprio monitor:** `319`
-- **Commits de projetos detectados nesta hora:** `1`
+- **Commits rastreados pelo ecossistema:** `5344`
+- **Commits dos projetos:** `5024`
+- **Commits do próprio monitor:** `320`
+- **Commits de projetos detectados nesta hora:** `4`
 
 > O contador acima é uma métrica própria do monitor. Ele não é o mesmo que **GitHub Contributions**. O contador do monitor cresce somente quando há mudança semântica e o snapshot é publicado; varreduras sem mudança são no-op.
 
 ## Mudanças detectadas
 
-- **Projeto-Baluarte** — 1 commit(s) — [c17dab69c1aa](https://github.com/Lucas-Belucci-Bellini/Projeto-Baluarte/commit/c17dab69c1aa877d761d28bf65630c919d7c02db) — Atualiza câmbio (dólar, euro, bitcoin) [automático]
+- **Cronicas-da-Baluarte-Onde-os-Deuses-Sangram** — 4 commit(s) — [8c84068d97ec](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/8c84068d97eceaab81b9ca48492469c42fc72da0) — Merge pull request #9 from Lucas-Belucci-Bellini/claude/upbeat-ptolemy-k31csp
 
 ## Erros de consulta
 
