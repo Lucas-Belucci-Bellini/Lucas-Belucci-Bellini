@@ -1,8 +1,8 @@
 {
   "login": "Lucas-Belucci-Bellini",
-  "window_start": "2025-11-29",
-  "window_end": "2026-11-29",
-  "generated_at": "2026-11-29T15:39:56+00:00",
+  "window_start": "2025-11-30",
+  "window_end": "2026-11-30",
+  "generated_at": "2026-11-30T19:25:22+00:00",
   "source": "GitHub GraphQL API / contributionsCollection",
   "rows": [
     {
@@ -13,7 +13,7 @@
       "reviews": 0,
       "repositories": 0,
       "restricted": 0,
-      "period_start": "2025-11-29",
+      "period_start": "2025-11-30",
       "period_end": "2025-11-30"
     },
     {
@@ -72,32 +72,32 @@
       "period_end": "2026-04-30"
     },
     {
-      "total": 363,
-      "commits": 175,
-      "pull_requests": 167,
+      "total": 124,
+      "commits": 66,
+      "pull_requests": 38,
       "issues": 8,
       "reviews": 1,
-      "repositories": 12,
+      "repositories": 11,
       "restricted": 0,
       "period_start": "2026-05-01",
       "period_end": "2026-05-31"
     },
     {
-      "total": 382,
-      "commits": 181,
-      "pull_requests": 153,
-      "issues": 41,
-      "reviews": 1,
+      "total": 78,
+      "commits": 54,
+      "pull_requests": 18,
+      "issues": 0,
+      "reviews": 0,
       "repositories": 6,
       "restricted": 0,
       "period_start": "2026-06-01",
       "period_end": "2026-06-30"
     },
     {
-      "total": 390,
-      "commits": 252,
-      "pull_requests": 79,
-      "issues": 31,
+      "total": 89,
+      "commits": 50,
+      "pull_requests": 8,
+      "issues": 3,
       "reviews": 0,
       "repositories": 28,
       "restricted": 0,
@@ -105,21 +105,21 @@
       "period_end": "2026-07-31"
     },
     {
-      "total": 807,
-      "commits": 604,
-      "pull_requests": 177,
-      "issues": 17,
-      "reviews": 1,
+      "total": 245,
+      "commits": 168,
+      "pull_requests": 57,
+      "issues": 12,
+      "reviews": 0,
       "repositories": 8,
       "restricted": 0,
       "period_start": "2026-08-01",
       "period_end": "2026-08-31"
     },
     {
-      "total": 106,
+      "total": 105,
       "commits": 73,
       "pull_requests": 13,
-      "issues": 15,
+      "issues": 14,
       "reviews": 0,
       "repositories": 5,
       "restricted": 0,
@@ -138,15 +138,15 @@
       "period_end": "2026-10-31"
     },
     {
-      "total": 153,
-      "commits": 85,
-      "pull_requests": 38,
-      "issues": 22,
+      "total": 193,
+      "commits": 115,
+      "pull_requests": 44,
+      "issues": 26,
       "reviews": 0,
       "repositories": 8,
       "restricted": 0,
       "period_start": "2026-11-01",
-      "period_end": "2026-11-29"
+      "period_end": "2026-11-30"
     }
   ]
 }
