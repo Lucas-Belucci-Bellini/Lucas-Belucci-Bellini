@@ -2,7 +2,7 @@
 
 > Snapshot horário do ecossistema público. O perfil acompanha o último commit de cada repositório e agrega mudanças; ele não espelha o histórico inteiro dos projetos.
 
-**Última varredura:** `2026-11-30T08:24:06Z`  
+**Última varredura:** `2026-11-30T22:33:22Z`  
 **Intervalo configurado:** `1 hora`  
 **Repositórios acompanhados:** `70`  
 **Repositórios com mudanças desde a última varredura:** `1`  
@@ -10,16 +10,16 @@
 
 ## Contadores
 
-- **Commits rastreados pelo ecossistema:** `5344`
-- **Commits dos projetos:** `5024`
-- **Commits do próprio monitor:** `320`
-- **Commits de projetos detectados nesta hora:** `4`
+- **Commits rastreados pelo ecossistema:** `5386`
+- **Commits dos projetos:** `5065`
+- **Commits do próprio monitor:** `321`
+- **Commits de projetos detectados nesta hora:** `41`
 
 > O contador acima é uma métrica própria do monitor. Ele não é o mesmo que **GitHub Contributions**. O contador do monitor cresce somente quando há mudança semântica e o snapshot é publicado; varreduras sem mudança são no-op.
 
 ## Mudanças detectadas
 
-- **Cronicas-da-Baluarte-Onde-os-Deuses-Sangram** — 4 commit(s) — [8c84068d97ec](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/8c84068d97eceaab81b9ca48492469c42fc72da0) — Merge pull request #9 from Lucas-Belucci-Bellini/claude/upbeat-ptolemy-k31csp
+- **Cronicas-da-Baluarte-Onde-os-Deuses-Sangram** — 41 commit(s) — [732e6b89884e](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/732e6b89884e90e61aa981f22163d1db4993adf2) — Adiciona Capítulo 17 — O peso de esperar
 
 ## Erros de consulta
 
