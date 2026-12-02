@@ -2,7 +2,7 @@
 
 > Snapshot horário do ecossistema público. O perfil acompanha o último commit de cada repositório e agrega mudanças; ele não espelha o histórico inteiro dos projetos.
 
-**Última varredura:** `2026-12-01T11:48:47Z`  
+**Última varredura:** `2026-12-02T10:51:09Z`  
 **Intervalo configurado:** `1 hora`  
 **Repositórios acompanhados:** `70`  
 **Repositórios com mudanças desde a última varredura:** `1`  
@@ -10,16 +10,16 @@
 
 ## Contadores
 
-- **Commits rastreados pelo ecossistema:** `5416`
-- **Commits dos projetos:** `5094`
-- **Commits do próprio monitor:** `322`
-- **Commits de projetos detectados nesta hora:** `29`
+- **Commits rastreados pelo ecossistema:** `5434`
+- **Commits dos projetos:** `5111`
+- **Commits do próprio monitor:** `323`
+- **Commits de projetos detectados nesta hora:** `17`
 
 > O contador acima é uma métrica própria do monitor. Ele não é o mesmo que **GitHub Contributions**. O contador do monitor cresce somente quando há mudança semântica e o snapshot é publicado; varreduras sem mudança são no-op.
 
 ## Mudanças detectadas
 
-- **Cronicas-da-Baluarte-Onde-os-Deuses-Sangram** — 29 commit(s) — [cf44a848d9aa](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/cf44a848d9aa43b48912026de33767066423ff4d) — História: Capítulo 43 — Preparando a viagem
+- **Cronicas-da-Baluarte-Onde-os-Deuses-Sangram** — 17 commit(s) — [c75b0067af4f](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/c75b0067af4f633ed9c123652f3179d962f315ea) — História: Capítulo 51 — Os velhos contatos
 
 ## Erros de consulta
 

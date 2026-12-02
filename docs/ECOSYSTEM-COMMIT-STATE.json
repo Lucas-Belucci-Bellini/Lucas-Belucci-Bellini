@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-01T11:48:47Z",
+  "scanned_at": "2026-12-02T10:51:09Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -250,10 +250,10 @@
     },
     "Cronicas-da-Baluarte-Onde-os-Deuses-Sangram": {
       "branch": "main",
-      "sha": "cf44a848d9aa43b48912026de33767066423ff4d",
-      "date": "2026-12-01T06:13:13Z",
-      "message": "História: Capítulo 43 — Preparando a viagem",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/cf44a848d9aa43b48912026de33767066423ff4d"
+      "sha": "c75b0067af4f633ed9c123652f3179d962f315ea",
+      "date": "2026-12-02T00:14:25Z",
+      "message": "História: Capítulo 51 — Os velhos contatos",
+      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/c75b0067af4f633ed9c123652f3179d962f315ea"
     },
     "Customizable-birthday-invitation": {
       "branch": "main",
@@ -486,10 +486,10 @@
     }
   },
   "metrics": {
-    "tracked_commits": 5416,
-    "project_commits": 5094,
-    "monitor_commits": 322,
-    "detected_project_commits_this_scan": 29,
+    "tracked_commits": 5434,
+    "project_commits": 5111,
+    "monitor_commits": 323,
+    "detected_project_commits_this_scan": 17,
     "monitor_commit_this_scan": 1
   },
   "summary": {
