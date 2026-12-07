@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-07T08:07:34Z",
+  "scanned_at": "2026-12-07T21:52:52Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -250,10 +250,10 @@
     },
     "Cronicas-da-Baluarte-Onde-os-Deuses-Sangram": {
       "branch": "main",
-      "sha": "53a85e953200c9e355ece59ba257f04f3d8ae6a7",
-      "date": "2026-12-07T00:58:04Z",
-      "message": "Merge pull request #63 from Lucas-Belucci-Bellini/claude/upbeat-ptolemy-k31csp",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/53a85e953200c9e355ece59ba257f04f3d8ae6a7"
+      "sha": "9c3fc712a245e60c9fbe13b991fb1ec416466b7e",
+      "date": "2026-12-07T19:01:56Z",
+      "message": "cap 24 do a nevoa e o aço",
+      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/9c3fc712a245e60c9fbe13b991fb1ec416466b7e"
     },
     "Customizable-birthday-invitation": {
       "branch": "main",
@@ -486,10 +486,10 @@
     }
   },
   "metrics": {
-    "tracked_commits": 5443,
-    "project_commits": 5118,
-    "monitor_commits": 325,
-    "detected_project_commits_this_scan": 4,
+    "tracked_commits": 5445,
+    "project_commits": 5119,
+    "monitor_commits": 326,
+    "detected_project_commits_this_scan": 1,
     "monitor_commit_this_scan": 1
   },
   "summary": {

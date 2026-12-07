@@ -2,7 +2,7 @@
 
 > Snapshot horário do ecossistema público. O perfil acompanha o último commit de cada repositório e agrega mudanças; ele não espelha o histórico inteiro dos projetos.
 
-**Última varredura:** `2026-12-07T08:07:34Z`  
+**Última varredura:** `2026-12-07T21:52:52Z`  
 **Intervalo configurado:** `1 hora`  
 **Repositórios acompanhados:** `70`  
 **Repositórios com mudanças desde a última varredura:** `1`  
@@ -10,16 +10,16 @@
 
 ## Contadores
 
-- **Commits rastreados pelo ecossistema:** `5443`
-- **Commits dos projetos:** `5118`
-- **Commits do próprio monitor:** `325`
-- **Commits de projetos detectados nesta hora:** `4`
+- **Commits rastreados pelo ecossistema:** `5445`
+- **Commits dos projetos:** `5119`
+- **Commits do próprio monitor:** `326`
+- **Commits de projetos detectados nesta hora:** `1`
 
 > O contador acima é uma métrica própria do monitor. Ele não é o mesmo que **GitHub Contributions**. O contador do monitor cresce somente quando há mudança semântica e o snapshot é publicado; varreduras sem mudança são no-op.
 
 ## Mudanças detectadas
 
-- **Cronicas-da-Baluarte-Onde-os-Deuses-Sangram** — 4 commit(s) — [53a85e953200](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/53a85e953200c9e355ece59ba257f04f3d8ae6a7) — Merge pull request #63 from Lucas-Belucci-Bellini/claude/upbeat-ptolemy-k31csp
+- **Cronicas-da-Baluarte-Onde-os-Deuses-Sangram** — 1 commit(s) — [9c3fc712a245](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/9c3fc712a245e60c9fbe13b991fb1ec416466b7e) — cap 24 do a nevoa e o aço
 
 ## Erros de consulta
 
