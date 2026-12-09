@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-08T07:41:15Z",
+  "scanned_at": "2026-12-09T05:44:14Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -250,10 +250,10 @@
     },
     "Cronicas-da-Baluarte-Onde-os-Deuses-Sangram": {
       "branch": "main",
-      "sha": "bbdc3d71d462aa0a6c13f5a932050673c6fdf4dd",
-      "date": "2026-12-08T03:04:56Z",
-      "message": "Merge pull request #73 from Lucas-Belucci-Bellini/claude/upbeat-ptolemy-k31csp",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/bbdc3d71d462aa0a6c13f5a932050673c6fdf4dd"
+      "sha": "73eaf98a408121b70b7f666a086e7bb514b65527",
+      "date": "2026-12-09T01:55:19Z",
+      "message": "Merge pull request #81 from Lucas-Belucci-Bellini/claude/caps-23-25-rev",
+      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/73eaf98a408121b70b7f666a086e7bb514b65527"
     },
     "Customizable-birthday-invitation": {
       "branch": "main",
@@ -486,10 +486,10 @@
     }
   },
   "metrics": {
-    "tracked_commits": 5465,
-    "project_commits": 5138,
-    "monitor_commits": 327,
-    "detected_project_commits_this_scan": 19,
+    "tracked_commits": 5481,
+    "project_commits": 5153,
+    "monitor_commits": 328,
+    "detected_project_commits_this_scan": 15,
     "monitor_commit_this_scan": 1
   },
   "summary": {
