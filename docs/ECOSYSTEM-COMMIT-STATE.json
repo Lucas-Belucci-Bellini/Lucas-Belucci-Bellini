@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-09T05:44:14Z",
+  "scanned_at": "2026-12-11T03:26:01Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -250,10 +250,10 @@
     },
     "Cronicas-da-Baluarte-Onde-os-Deuses-Sangram": {
       "branch": "main",
-      "sha": "73eaf98a408121b70b7f666a086e7bb514b65527",
-      "date": "2026-12-09T01:55:19Z",
-      "message": "Merge pull request #81 from Lucas-Belucci-Bellini/claude/caps-23-25-rev",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/73eaf98a408121b70b7f666a086e7bb514b65527"
+      "sha": "f65b6313872f4be31813ee6806c23980bfbd4c5c",
+      "date": "2026-12-11T01:22:44Z",
+      "message": "Arsenal e Garagem da 141: lotes 10 e 11 (18 veículos novos)",
+      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/f65b6313872f4be31813ee6806c23980bfbd4c5c"
     },
     "Customizable-birthday-invitation": {
       "branch": "main",
@@ -486,10 +486,10 @@
     }
   },
   "metrics": {
-    "tracked_commits": 5481,
-    "project_commits": 5153,
-    "monitor_commits": 328,
-    "detected_project_commits_this_scan": 15,
+    "tracked_commits": 5483,
+    "project_commits": 5154,
+    "monitor_commits": 329,
+    "detected_project_commits_this_scan": 1,
     "monitor_commit_this_scan": 1
   },
   "summary": {

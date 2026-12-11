@@ -2,7 +2,7 @@
 
 > Snapshot horário do ecossistema público. O perfil acompanha o último commit de cada repositório e agrega mudanças; ele não espelha o histórico inteiro dos projetos.
 
-**Última varredura:** `2026-12-09T05:44:14Z`  
+**Última varredura:** `2026-12-11T03:26:01Z`  
 **Intervalo configurado:** `1 hora`  
 **Repositórios acompanhados:** `70`  
 **Repositórios com mudanças desde a última varredura:** `1`  
@@ -10,16 +10,16 @@
 
 ## Contadores
 
-- **Commits rastreados pelo ecossistema:** `5481`
-- **Commits dos projetos:** `5153`
-- **Commits do próprio monitor:** `328`
-- **Commits de projetos detectados nesta hora:** `15`
+- **Commits rastreados pelo ecossistema:** `5483`
+- **Commits dos projetos:** `5154`
+- **Commits do próprio monitor:** `329`
+- **Commits de projetos detectados nesta hora:** `1`
 
 > O contador acima é uma métrica própria do monitor. Ele não é o mesmo que **GitHub Contributions**. O contador do monitor cresce somente quando há mudança semântica e o snapshot é publicado; varreduras sem mudança são no-op.
 
 ## Mudanças detectadas
 
-- **Cronicas-da-Baluarte-Onde-os-Deuses-Sangram** — 15 commit(s) — [73eaf98a4081](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/73eaf98a408121b70b7f666a086e7bb514b65527) — Merge pull request #81 from Lucas-Belucci-Bellini/claude/caps-23-25-rev
+- **Cronicas-da-Baluarte-Onde-os-Deuses-Sangram** — 1 commit(s) — [f65b6313872f](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/f65b6313872f4be31813ee6806c23980bfbd4c5c) — Arsenal e Garagem da 141: lotes 10 e 11 (18 veículos novos)
 
 ## Erros de consulta
 
