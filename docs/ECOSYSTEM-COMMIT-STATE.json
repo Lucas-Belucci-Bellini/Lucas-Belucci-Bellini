@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-11T03:26:01Z",
+  "scanned_at": "2026-12-11T20:51:09Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -250,10 +250,10 @@
     },
     "Cronicas-da-Baluarte-Onde-os-Deuses-Sangram": {
       "branch": "main",
-      "sha": "f65b6313872f4be31813ee6806c23980bfbd4c5c",
-      "date": "2026-12-11T01:22:44Z",
-      "message": "Arsenal e Garagem da 141: lotes 10 e 11 (18 veículos novos)",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/f65b6313872f4be31813ee6806c23980bfbd4c5c"
+      "sha": "6b12ea00094ac247cf8e8cab044774c2c980f1dc",
+      "date": "2026-12-11T14:43:39Z",
+      "message": "Clarifica cadeia de comando das patrulhas",
+      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/6b12ea00094ac247cf8e8cab044774c2c980f1dc"
     },
     "Customizable-birthday-invitation": {
       "branch": "main",
@@ -486,10 +486,10 @@
     }
   },
   "metrics": {
-    "tracked_commits": 5483,
-    "project_commits": 5154,
-    "monitor_commits": 329,
-    "detected_project_commits_this_scan": 1,
+    "tracked_commits": 5486,
+    "project_commits": 5156,
+    "monitor_commits": 330,
+    "detected_project_commits_this_scan": 2,
     "monitor_commit_this_scan": 1
   },
   "summary": {
