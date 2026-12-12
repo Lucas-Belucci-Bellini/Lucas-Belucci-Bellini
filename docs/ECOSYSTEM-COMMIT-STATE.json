@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-11T20:51:09Z",
+  "scanned_at": "2026-12-12T11:04:19Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -250,10 +250,10 @@
     },
     "Cronicas-da-Baluarte-Onde-os-Deuses-Sangram": {
       "branch": "main",
-      "sha": "6b12ea00094ac247cf8e8cab044774c2c980f1dc",
-      "date": "2026-12-11T14:43:39Z",
-      "message": "Clarifica cadeia de comando das patrulhas",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/6b12ea00094ac247cf8e8cab044774c2c980f1dc"
+      "sha": "ec54c601c8e8aae43c103c0bb4e9e22afab35c57",
+      "date": "2026-12-11T22:44:17Z",
+      "message": "Ajusta provocação de Lucas no capítulo 28",
+      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/ec54c601c8e8aae43c103c0bb4e9e22afab35c57"
     },
     "Customizable-birthday-invitation": {
       "branch": "main",
@@ -486,10 +486,10 @@
     }
   },
   "metrics": {
-    "tracked_commits": 5486,
-    "project_commits": 5156,
-    "monitor_commits": 330,
-    "detected_project_commits_this_scan": 2,
+    "tracked_commits": 5490,
+    "project_commits": 5159,
+    "monitor_commits": 331,
+    "detected_project_commits_this_scan": 3,
     "monitor_commit_this_scan": 1
   },
   "summary": {
