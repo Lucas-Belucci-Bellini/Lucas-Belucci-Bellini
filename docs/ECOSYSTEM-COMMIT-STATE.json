@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-14T07:52:05Z",
+  "scanned_at": "2026-12-15T05:05:04Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -250,10 +250,10 @@
     },
     "Cronicas-da-Baluarte-Onde-os-Deuses-Sangram": {
       "branch": "main",
-      "sha": "88d430d0dd7a58bfb386d7ccca50325bf27db2a3",
-      "date": "2026-12-14T06:14:59Z",
-      "message": "Merge PR #105: caps 96 a 120, issue #104 e cena do cap 60",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/88d430d0dd7a58bfb386d7ccca50325bf27db2a3"
+      "sha": "0fba89e04947fa6c04585a2f7874e0f6a25d5bfd",
+      "date": "2026-12-15T04:24:34Z",
+      "message": "Reforça a personalidade do arco 26",
+      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/0fba89e04947fa6c04585a2f7874e0f6a25d5bfd"
     },
     "Customizable-birthday-invitation": {
       "branch": "main",
@@ -486,10 +486,10 @@
     }
   },
   "metrics": {
-    "tracked_commits": 5526,
-    "project_commits": 5192,
-    "monitor_commits": 334,
-    "detected_project_commits_this_scan": 11,
+    "tracked_commits": 5556,
+    "project_commits": 5221,
+    "monitor_commits": 335,
+    "detected_project_commits_this_scan": 29,
     "monitor_commit_this_scan": 1
   },
   "summary": {
