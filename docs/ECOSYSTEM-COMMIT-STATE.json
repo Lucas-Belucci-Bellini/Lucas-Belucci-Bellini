@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-16T12:23:01Z",
+  "scanned_at": "2026-12-16T21:43:18Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -250,10 +250,10 @@
     },
     "Cronicas-da-Baluarte-Onde-os-Deuses-Sangram": {
       "branch": "main",
-      "sha": "0b98a42a00c041df5a9af3c26e4556d890d3c49b",
-      "date": "2026-12-16T11:43:48Z",
-      "message": "Merge pull request #204 from Lucas-Belucci-Bellini/codex/arco-26-passagem-29-caps-48-50",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/0b98a42a00c041df5a9af3c26e4556d890d3c49b"
+      "sha": "7a46d1fe4b485c0665ba8ccc5107072291b8ab09",
+      "date": "2026-12-16T20:35:47Z",
+      "message": "Mostra diagramas narrativos como grafos integrais (#214)",
+      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/7a46d1fe4b485c0665ba8ccc5107072291b8ab09"
     },
     "Customizable-birthday-invitation": {
       "branch": "main",
@@ -486,10 +486,10 @@
     }
   },
   "metrics": {
-    "tracked_commits": 5899,
-    "project_commits": 5562,
-    "monitor_commits": 337,
-    "detected_project_commits_this_scan": 244,
+    "tracked_commits": 5919,
+    "project_commits": 5581,
+    "monitor_commits": 338,
+    "detected_project_commits_this_scan": 19,
     "monitor_commit_this_scan": 1
   },
   "summary": {
