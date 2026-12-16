@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-16T01:10:05Z",
+  "scanned_at": "2026-12-16T12:23:01Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -250,10 +250,10 @@
     },
     "Cronicas-da-Baluarte-Onde-os-Deuses-Sangram": {
       "branch": "main",
-      "sha": "7f411187aa265a36500604e78c646c620671128d",
-      "date": "2026-12-15T23:58:28Z",
-      "message": "Adiciona capítulos 81 a 90 do arco 26",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/7f411187aa265a36500604e78c646c620671128d"
+      "sha": "0b98a42a00c041df5a9af3c26e4556d890d3c49b",
+      "date": "2026-12-16T11:43:48Z",
+      "message": "Merge pull request #204 from Lucas-Belucci-Bellini/codex/arco-26-passagem-29-caps-48-50",
+      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/0b98a42a00c041df5a9af3c26e4556d890d3c49b"
     },
     "Customizable-birthday-invitation": {
       "branch": "main",
@@ -486,10 +486,10 @@
     }
   },
   "metrics": {
-    "tracked_commits": 5654,
-    "project_commits": 5318,
-    "monitor_commits": 336,
-    "detected_project_commits_this_scan": 97,
+    "tracked_commits": 5899,
+    "project_commits": 5562,
+    "monitor_commits": 337,
+    "detected_project_commits_this_scan": 244,
     "monitor_commit_this_scan": 1
   },
   "summary": {
