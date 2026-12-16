@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-15T05:05:04Z",
+  "scanned_at": "2026-12-16T01:10:05Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -250,10 +250,10 @@
     },
     "Cronicas-da-Baluarte-Onde-os-Deuses-Sangram": {
       "branch": "main",
-      "sha": "0fba89e04947fa6c04585a2f7874e0f6a25d5bfd",
-      "date": "2026-12-15T04:24:34Z",
-      "message": "Reforça a personalidade do arco 26",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/0fba89e04947fa6c04585a2f7874e0f6a25d5bfd"
+      "sha": "7f411187aa265a36500604e78c646c620671128d",
+      "date": "2026-12-15T23:58:28Z",
+      "message": "Adiciona capítulos 81 a 90 do arco 26",
+      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/7f411187aa265a36500604e78c646c620671128d"
     },
     "Customizable-birthday-invitation": {
       "branch": "main",
@@ -486,10 +486,10 @@
     }
   },
   "metrics": {
-    "tracked_commits": 5556,
-    "project_commits": 5221,
-    "monitor_commits": 335,
-    "detected_project_commits_this_scan": 29,
+    "tracked_commits": 5654,
+    "project_commits": 5318,
+    "monitor_commits": 336,
+    "detected_project_commits_this_scan": 97,
     "monitor_commit_this_scan": 1
   },
   "summary": {
