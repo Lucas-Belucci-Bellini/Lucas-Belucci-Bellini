@@ -2,7 +2,7 @@
 
 > Snapshot horário do ecossistema público. O perfil acompanha o último commit de cada repositório e agrega mudanças; ele não espelha o histórico inteiro dos projetos.
 
-**Última varredura:** `2026-12-19T22:07:16Z`  
+**Última varredura:** `2026-12-20T00:56:08Z`  
 **Intervalo configurado:** `1 hora`  
 **Repositórios acompanhados:** `70`  
 **Repositórios com mudanças desde a última varredura:** `1`  
@@ -10,16 +10,16 @@
 
 ## Contadores
 
-- **Commits rastreados pelo ecossistema:** `6089`
-- **Commits dos projetos:** `5744`
-- **Commits do próprio monitor:** `345`
-- **Commits de projetos detectados nesta hora:** `35`
+- **Commits rastreados pelo ecossistema:** `6097`
+- **Commits dos projetos:** `5751`
+- **Commits do próprio monitor:** `346`
+- **Commits de projetos detectados nesta hora:** `7`
 
 > O contador acima é uma métrica própria do monitor. Ele não é o mesmo que **GitHub Contributions**. O contador do monitor cresce somente quando há mudança semântica e o snapshot é publicado; varreduras sem mudança são no-op.
 
 ## Mudanças detectadas
 
-- **Cronicas-da-Baluarte-Onde-os-Deuses-Sangram** — 35 commit(s) — [ca346e689ef3](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/ca346e689ef3d73628cb163e5b47689de17c65de) — Merge pull request #288 from Lucas-Belucci-Bellini/codex/issue-239-fase-3
+- **Cronicas-da-Baluarte-Onde-os-Deuses-Sangram** — 7 commit(s) — [03e5f16c0506](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/03e5f16c050681834bc57611262941881c719cca) — Merge pull request #293 from Lucas-Belucci-Bellini/claude/arco-27-caps-31-60
 
 ## Erros de consulta
 

@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-19T22:07:16Z",
+  "scanned_at": "2026-12-20T00:56:08Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -250,10 +250,10 @@
     },
     "Cronicas-da-Baluarte-Onde-os-Deuses-Sangram": {
       "branch": "main",
-      "sha": "ca346e689ef3d73628cb163e5b47689de17c65de",
-      "date": "2026-12-19T20:36:34Z",
-      "message": "Merge pull request #288 from Lucas-Belucci-Bellini/codex/issue-239-fase-3",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/ca346e689ef3d73628cb163e5b47689de17c65de"
+      "sha": "03e5f16c050681834bc57611262941881c719cca",
+      "date": "2026-12-20T00:27:38Z",
+      "message": "Merge pull request #293 from Lucas-Belucci-Bellini/claude/arco-27-caps-31-60",
+      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/03e5f16c050681834bc57611262941881c719cca"
     },
     "Customizable-birthday-invitation": {
       "branch": "main",
@@ -486,10 +486,10 @@
     }
   },
   "metrics": {
-    "tracked_commits": 6089,
-    "project_commits": 5744,
-    "monitor_commits": 345,
-    "detected_project_commits_this_scan": 35,
+    "tracked_commits": 6097,
+    "project_commits": 5751,
+    "monitor_commits": 346,
+    "detected_project_commits_this_scan": 7,
     "monitor_commit_this_scan": 1
   },
   "summary": {
