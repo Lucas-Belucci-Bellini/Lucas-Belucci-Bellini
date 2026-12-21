@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-21T02:01:47Z",
+  "scanned_at": "2026-12-21T08:52:19Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -250,10 +250,10 @@
     },
     "Cronicas-da-Baluarte-Onde-os-Deuses-Sangram": {
       "branch": "main",
-      "sha": "959b3521eecad7b6e5594ad36c60204526ecba19",
-      "date": "2026-12-21T00:57:28Z",
-      "message": "Merge pull request #307 from Lucas-Belucci-Bellini/claude/project-thread-yka8gb",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/959b3521eecad7b6e5594ad36c60204526ecba19"
+      "sha": "084f81c5fbfbb9c08562cdcfc6850a2b1d9d808d",
+      "date": "2026-12-21T04:18:24Z",
+      "message": "docs: disponibilizar HANDOFF_ARCO_28.md na main",
+      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/084f81c5fbfbb9c08562cdcfc6850a2b1d9d808d"
     },
     "Customizable-birthday-invitation": {
       "branch": "main",
@@ -486,10 +486,10 @@
     }
   },
   "metrics": {
-    "tracked_commits": 6133,
-    "project_commits": 5784,
-    "monitor_commits": 349,
-    "detected_project_commits_this_scan": 7,
+    "tracked_commits": 6146,
+    "project_commits": 5796,
+    "monitor_commits": 350,
+    "detected_project_commits_this_scan": 12,
     "monitor_commit_this_scan": 1
   },
   "summary": {
