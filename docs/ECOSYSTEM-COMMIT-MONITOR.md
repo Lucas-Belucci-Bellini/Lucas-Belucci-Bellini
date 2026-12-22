@@ -2,24 +2,24 @@
 
 > Snapshot horário do ecossistema público. O perfil acompanha o último commit de cada repositório e agrega mudanças; ele não espelha o histórico inteiro dos projetos.
 
-**Última varredura:** `2026-12-22T01:24:39Z`  
+**Última varredura:** `2026-12-22T08:52:16Z`  
 **Intervalo configurado:** `1 hora`  
-**Repositórios acompanhados:** `70`  
-**Repositórios com mudanças desde a última varredura:** `1`  
+**Repositórios acompanhados:** `71`  
+**Repositórios com mudanças desde a última varredura:** `0`  
 **Falhas de consulta:** `3`
 
 ## Contadores
 
-- **Commits rastreados pelo ecossistema:** `6194`
+- **Commits rastreados pelo ecossistema:** `6195`
 - **Commits dos projetos:** `5843`
-- **Commits do próprio monitor:** `351`
-- **Commits de projetos detectados nesta hora:** `47`
+- **Commits do próprio monitor:** `352`
+- **Commits de projetos detectados nesta hora:** `0`
 
 > O contador acima é uma métrica própria do monitor. Ele não é o mesmo que **GitHub Contributions**. O contador do monitor cresce somente quando há mudança semântica e o snapshot é publicado; varreduras sem mudança são no-op.
 
 ## Mudanças detectadas
 
-- **Cronicas-da-Baluarte-Onde-os-Deuses-Sangram** — 47 commit(s) — [7e73a8e9e62d](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/7e73a8e9e62ddcd18f89f78de7a9e0b72344bda2) — Sincroniza o original e o manifesto com os 146 capítulos de Um Novo Mundo
+- Nenhuma mudança desde a última varredura.
 
 ## Erros de consulta
 
