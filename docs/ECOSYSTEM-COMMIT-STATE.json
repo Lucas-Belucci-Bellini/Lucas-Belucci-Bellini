@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-21T08:52:19Z",
+  "scanned_at": "2026-12-22T01:24:39Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -250,10 +250,10 @@
     },
     "Cronicas-da-Baluarte-Onde-os-Deuses-Sangram": {
       "branch": "main",
-      "sha": "084f81c5fbfbb9c08562cdcfc6850a2b1d9d808d",
-      "date": "2026-12-21T04:18:24Z",
-      "message": "docs: disponibilizar HANDOFF_ARCO_28.md na main",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/084f81c5fbfbb9c08562cdcfc6850a2b1d9d808d"
+      "sha": "7e73a8e9e62ddcd18f89f78de7a9e0b72344bda2",
+      "date": "2026-12-21T20:38:37Z",
+      "message": "Sincroniza o original e o manifesto com os 146 capítulos de Um Novo Mundo",
+      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/7e73a8e9e62ddcd18f89f78de7a9e0b72344bda2"
     },
     "Customizable-birthday-invitation": {
       "branch": "main",
@@ -486,10 +486,10 @@
     }
   },
   "metrics": {
-    "tracked_commits": 6146,
-    "project_commits": 5796,
-    "monitor_commits": 350,
-    "detected_project_commits_this_scan": 12,
+    "tracked_commits": 6194,
+    "project_commits": 5843,
+    "monitor_commits": 351,
+    "detected_project_commits_this_scan": 47,
     "monitor_commit_this_scan": 1
   },
   "summary": {
