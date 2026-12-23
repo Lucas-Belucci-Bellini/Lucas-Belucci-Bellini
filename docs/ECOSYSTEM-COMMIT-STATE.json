@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-23T02:18:45Z",
+  "scanned_at": "2026-12-23T09:57:21Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -257,10 +257,10 @@
     },
     "Cronicas-da-Baluarte-Onde-os-Deuses-Sangram": {
       "branch": "main",
-      "sha": "2c42be5c9df6bcb20d8aac9d968c7c301aa63953",
-      "date": "2026-12-23T01:57:38Z",
-      "message": "Merge pull request #344 from Lucas-Belucci-Bellini/claude/project-thread-3u2l3z",
-      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/2c42be5c9df6bcb20d8aac9d968c7c301aa63953"
+      "sha": "1cb73a26ab238c468b27563e78b2acecb85f9d79",
+      "date": "2026-12-23T05:31:14Z",
+      "message": "Merge pull request #352 from Lucas-Belucci-Bellini/claude/project-thread-ltwis8",
+      "url": "https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/commit/1cb73a26ab238c468b27563e78b2acecb85f9d79"
     },
     "Customizable-birthday-invitation": {
       "branch": "main",
@@ -493,9 +493,9 @@
     }
   },
   "metrics": {
-    "tracked_commits": 6273,
-    "project_commits": 5918,
-    "monitor_commits": 355,
+    "tracked_commits": 6290,
+    "project_commits": 5934,
+    "monitor_commits": 356,
     "detected_project_commits_this_scan": 16,
     "monitor_commit_this_scan": 1
   },
