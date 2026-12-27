@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-27T00:46:31Z",
+  "scanned_at": "2026-12-27T07:13:06Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -327,10 +327,10 @@
     },
     "GenerationZero-ModMenu": {
       "branch": "main",
-      "sha": "2e2263e70cd4ffb8391aab08b3886d3767b2ec82",
-      "date": "2026-12-26T23:31:15Z",
-      "message": "Add English installation and gameplay guide with bilingual menu labels",
-      "url": "https://github.com/Lucas-Belucci-Bellini/GenerationZero-ModMenu/commit/2e2263e70cd4ffb8391aab08b3886d3767b2ec82"
+      "sha": "e8c2252c3ab430166b3252dfb502912efe0606b0",
+      "date": "2026-12-27T01:21:04Z",
+      "message": "Aurora 1.1: switch between English and Brazilian Portuguese in Settings",
+      "url": "https://github.com/Lucas-Belucci-Bellini/GenerationZero-ModMenu/commit/e8c2252c3ab430166b3252dfb502912efe0606b0"
     },
     "Grupo-Atividade-4": {
       "branch": "main",
@@ -500,15 +500,15 @@
     }
   },
   "metrics": {
-    "tracked_commits": 6323,
-    "project_commits": 5964,
-    "monitor_commits": 359,
-    "detected_project_commits_this_scan": 0,
+    "tracked_commits": 6325,
+    "project_commits": 5965,
+    "monitor_commits": 360,
+    "detected_project_commits_this_scan": 1,
     "monitor_commit_this_scan": 1
   },
   "summary": {
     "repositories_scanned": 72,
-    "repositories_changed": 0,
+    "repositories_changed": 1,
     "errors": 3
   },
   "errors": [
