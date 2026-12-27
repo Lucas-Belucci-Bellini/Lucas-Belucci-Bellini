@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "scanned_at": "2026-12-24T02:37:35Z",
+  "scanned_at": "2026-12-27T00:46:31Z",
   "scan_interval": "hourly",
   "repositories": {
     "Academic-Portfolio": {
@@ -325,6 +325,13 @@
       "message": "feat: add stabilization utility to toggle conflicting Black Mesa particles and scripts folders to prevent crashes",
       "url": "https://github.com/Lucas-Belucci-Bellini/G-mod-Black-mesa/commit/23be603a582d88f570f14e496b7917e11840e78a"
     },
+    "GenerationZero-ModMenu": {
+      "branch": "main",
+      "sha": "2e2263e70cd4ffb8391aab08b3886d3767b2ec82",
+      "date": "2026-12-26T23:31:15Z",
+      "message": "Add English installation and gameplay guide with bilingual menu labels",
+      "url": "https://github.com/Lucas-Belucci-Bellini/GenerationZero-ModMenu/commit/2e2263e70cd4ffb8391aab08b3886d3767b2ec82"
+    },
     "Grupo-Atividade-4": {
       "branch": "main",
       "sha": "601f7fcd8ee284e9756b1fa788fc6323b8772453",
@@ -493,15 +500,15 @@
     }
   },
   "metrics": {
-    "tracked_commits": 6322,
+    "tracked_commits": 6323,
     "project_commits": 5964,
-    "monitor_commits": 358,
-    "detected_project_commits_this_scan": 4,
+    "monitor_commits": 359,
+    "detected_project_commits_this_scan": 0,
     "monitor_commit_this_scan": 1
   },
   "summary": {
-    "repositories_scanned": 71,
-    "repositories_changed": 1,
+    "repositories_scanned": 72,
+    "repositories_changed": 0,
     "errors": 3
   },
   "errors": [
