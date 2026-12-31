@@ -1,8 +1,8 @@
 {
   "login": "Lucas-Belucci-Bellini",
-  "window_start": "2025-12-30",
-  "window_end": "2026-12-30",
-  "generated_at": "2026-12-30T14:29:16+00:00",
+  "window_start": "2025-12-31",
+  "window_end": "2026-12-31",
+  "generated_at": "2026-12-31T14:40:53+00:00",
   "source": "GitHub GraphQL API / contributionsCollection",
   "rows": [
     {
@@ -13,7 +13,7 @@
       "reviews": 0,
       "repositories": 0,
       "restricted": 0,
-      "period_start": "2025-12-30",
+      "period_start": "2025-12-31",
       "period_end": "2025-12-31"
     },
     {
@@ -146,7 +146,7 @@
       "repositories": 4,
       "restricted": 0,
       "period_start": "2026-12-01",
-      "period_end": "2026-12-30"
+      "period_end": "2026-12-31"
     }
   ]
 }
